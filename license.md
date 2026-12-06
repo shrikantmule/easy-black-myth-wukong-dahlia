@@ -191,4 +191,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Black Myth: Wukong · Updated 2026-12-05 · Shared under the MIT License*
+*Black Myth: Wukong · Updated 2026-12-06 · Shared under the MIT License*
